@@ -1,7 +1,8 @@
 'use client'
 
+import Image from 'next/image'
 import Link from 'next/link'
-import { MessageCircle, Globe, Mail, Share2, Code2 } from 'lucide-react'
+import { Globe, Mail, Share2, Code2 } from 'lucide-react'
 
 const navLinks = [
   { label: 'Home', href: '#home' },
@@ -40,9 +41,15 @@ export default function Footer() {
               onClick={(e) => handleNavClick(e, '#home')}
               className="flex items-center gap-2 group w-fit"
             >
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#00AEEF] to-[#0077B6] flex items-center justify-center shadow-lg shadow-[#00AEEF]/30 group-hover:shadow-[#00AEEF]/50 transition-shadow">
-                <MessageCircle className="w-5 h-5 text-white" strokeWidth={2.5} />
-              </div>
+            <div className="w-9 h-9 rounded-xl overflow-hidden shadow-lg shadow-[#00AEEF]/30 group-hover:shadow-[#00AEEF]/50 transition-shadow flex-shrink-0">
+              <Image
+                src="/logo.jpeg"
+                alt="ChatApplus Logo"
+                width={36}
+                height={36}
+                className="w-full h-full object-cover"
+              />
+            </div>
               <span className="text-xl font-bold bg-gradient-to-r from-white to-[#00AEEF] bg-clip-text text-transparent">
                 ChatApplus
               </span>

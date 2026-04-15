@@ -1,5 +1,6 @@
 import Link from 'next/link'
-import { MessageCircle, ArrowLeft, Mail, Shield } from 'lucide-react'
+import { ArrowLeft, Mail, Shield } from 'lucide-react'
+import Image from 'next/image'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -89,8 +90,14 @@ export default function PrivacyPolicyPage() {
             className="flex items-center gap-2 group"
             id="privacy-logo"
           >
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-[#00AEEF] to-[#0077B6] flex items-center justify-center shadow-lg shadow-[#00AEEF]/30 group-hover:shadow-[#00AEEF]/50 transition-shadow">
-              <MessageCircle className="w-4 h-4 text-white" strokeWidth={2.5} />
+            <div className="w-8 h-8 rounded-lg overflow-hidden shadow-lg shadow-[#00AEEF]/30 group-hover:shadow-[#00AEEF]/50 transition-shadow flex-shrink-0">
+              <Image
+                src="/logo.jpeg"
+                alt="ChatApplus Logo"
+                width={32}
+                height={32}
+                className="w-full h-full object-cover"
+              />
             </div>
             <span className="text-lg font-bold bg-gradient-to-r from-white to-[#00AEEF] bg-clip-text text-transparent">
               ChatApplus

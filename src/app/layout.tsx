@@ -9,15 +9,24 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL('http://localhost:3000'),
   title: 'ChatApplus - Connect Instantly, Share Freely',
   description:
     'ChatApplus is a next-generation messaging app with real-time chat, HD video calls, stories, and end-to-end encryption. Stay connected securely.',
   keywords: ['chat app', 'messaging', 'video calls', 'encrypted chat', 'ChatApplus'],
+  icons: {
+    icon: [
+      { url: '/logo.jpeg', type: 'image/jpeg' },
+    ],
+    shortcut: '/logo.jpeg',
+    apple: '/logo.jpeg',
+  },
   openGraph: {
     title: 'ChatApplus - Connect Instantly, Share Freely',
     description:
       'Next-generation messaging with real-time chat, stories, HD video calls, and end-to-end encryption.',
     type: 'website',
+    images: ['/logo.jpeg'],
   },
 }
 

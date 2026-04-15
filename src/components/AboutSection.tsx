@@ -161,7 +161,7 @@ const featureRows = [
     bullets: [
       'Instant delivery with real-time sync',
       'Read receipts & typing indicators',
-      'Group chats up to 256 people',
+      'Group chats',
     ],
     visual: <MessagingVisual />,
     reverse: false,

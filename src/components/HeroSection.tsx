@@ -165,10 +165,10 @@ export default function HeroSection() {
       />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pt-24 pb-20 md:pt-32 md:pb-28">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 lg:gap-20 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10 items-center">
 
           {/* ── Left: Copy ── */}
-          <div>
+          <div className="lg:pl-8 xl:pl-12">
             {/* Badge */}
             <motion.div
               initial={{ opacity: 0, y: 16 }}
@@ -185,11 +185,9 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.1 }}
-              className="text-5xl sm:text-6xl lg:text-[4.5rem] font-extrabold tracking-tight leading-[1.06] mb-6"
+              className="text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight leading-[1.1] mb-6"
             >
-              <span className="text-white">Connect</span>
-              <br />
-              <span className="text-white">Instantly.</span>
+              <span className="text-white">Connect Instantly.</span>
               <br />
               <span className="bg-gradient-to-r from-[#00AEEF] via-sky-300 to-[#0077B6] bg-clip-text text-transparent">
                 Chat Freely.
@@ -260,7 +258,7 @@ export default function HeroSection() {
           </div>
 
           {/* ── Right: Phone mockup ── */}
-          <div className="flex justify-center lg:justify-end">
+          <div className="flex justify-center">
             <PhoneMockup />
           </div>
         </div>
