@@ -20,8 +20,8 @@ interface Feature {
   icon: LucideIcon
   title: string
   description: string
-  gradient: string
-  iconBg: string
+  iconGradient: string
+  glowColor: string
 }
 
 const features: Feature[] = [
@@ -29,73 +29,73 @@ const features: Feature[] = [
     icon: MessageCircle,
     title: 'One-to-One Chat',
     description:
-      'Private, real-time messaging with read receipts, typing indicators, and rich media support.',
-    gradient: 'from-[#00AEEF]/10 to-[#0077B6]/10',
-    iconBg: 'from-[#00AEEF] to-[#0077B6]',
+      'Private real-time messaging with read receipts, typing indicators, and rich media support.',
+    iconGradient: 'from-[#00AEEF] to-[#0077B6]',
+    glowColor: '#00AEEF',
   },
   {
     icon: Image,
     title: 'Share Photos & Videos',
     description:
-      'Send high-quality photos and videos effortlessly. View them inline with our beautiful media viewer.',
-    gradient: 'from-pink-600/10 to-rose-600/10',
-    iconBg: 'from-pink-500 to-rose-500',
+      'Send full-quality photos and videos. View them inline with a beautiful media viewer.',
+    iconGradient: 'from-pink-500 to-rose-500',
+    glowColor: '#ec4899',
   },
   {
     icon: BookOpen,
     title: 'Stories',
     description:
-      'Share your moments with the world. Post photos, videos, and text stories that disappear in 24 hours.',
-    gradient: 'from-amber-600/10 to-orange-600/10',
-    iconBg: 'from-amber-500 to-orange-500',
+      'Post photos, videos, and text stories that disappear in 24 hours - just like that.',
+    iconGradient: 'from-amber-500 to-orange-500',
+    glowColor: '#f59e0b',
   },
   {
     icon: Users,
     title: 'Contacts Hub',
     description:
-      "Manage your connections in one place. Discover who's on ChatApplus and stay organized effortlessly.",
-    gradient: 'from-sky-500/10 to-[#00AEEF]/10',
-    iconBg: 'from-sky-400 to-[#00AEEF]',
+      "Discover who's on ChatApplus and manage all your connections in one beautiful place.",
+    iconGradient: 'from-sky-400 to-[#00AEEF]',
+    glowColor: '#38bdf8',
   },
   {
     icon: Smile,
     title: 'Express Hub',
     description:
-      'A rich library of stickers, GIFs, and emoji reactions so you can express exactly how you feel.',
-    gradient: 'from-yellow-600/10 to-lime-600/10',
-    iconBg: 'from-yellow-500 to-lime-500',
+      'A rich library of stickers, GIFs, and emoji reactions to express exactly how you feel.',
+    iconGradient: 'from-yellow-400 to-lime-500',
+    glowColor: '#a3e635',
   },
   {
     icon: Heart,
     title: 'Likes Hub',
     description:
-      'React to messages and stories with likes and emoji. See who loved your content at a glance.',
-    gradient: 'from-red-600/10 to-pink-600/10',
-    iconBg: 'from-red-500 to-pink-500',
+      'React to messages and stories with likes and emoji. See who loved your content.',
+    iconGradient: 'from-red-500 to-pink-500',
+    glowColor: '#ef4444',
   },
   {
     icon: Phone,
     title: 'Voice Calls',
     description:
-      'Crystal-clear voice calls with noise cancellation. Stay connected wherever you are in the world.',
-    gradient: 'from-emerald-600/10 to-teal-600/10',
-    iconBg: 'from-emerald-500 to-teal-500',
+      'Crystal-clear voice calls with noise cancellation. Connected, wherever you are.',
+    iconGradient: 'from-emerald-500 to-teal-500',
+    glowColor: '#10b981',
   },
   {
     icon: Video,
     title: 'Video Calls',
     description:
-      'HD video calling with virtual backgrounds and group video support. Face-to-face from anywhere.',
-    gradient: 'from-[#0077B6]/10 to-[#00AEEF]/10',
-    iconBg: 'from-[#0077B6] to-[#00AEEF]',
+      'HD video calling with virtual backgrounds and group video. Face-to-face from anywhere.',
+    iconGradient: 'from-[#0077B6] to-[#00AEEF]',
+    glowColor: '#00AEEF',
   },
   {
     icon: Lock,
     title: 'End-to-End Encryption',
     description:
-      'Military-grade encryption on every message and call. Zero access - not even us.',
-    gradient: 'from-slate-600/20 to-slate-700/20',
-    iconBg: 'from-slate-500 to-slate-600',
+      'Encryption on every message and call. Zero access - not even us.',
+    iconGradient: 'from-slate-500 to-slate-600',
+    glowColor: '#94a3b8',
   },
 ]
 
@@ -106,35 +106,47 @@ interface FeatureCardProps {
 
 export function FeatureCard({ feature, index }: FeatureCardProps) {
   const ref = useRef(null)
-  const inView = useInView(ref, { once: true, margin: '-60px' })
+  const inView = useInView(ref, { once: true, margin: '-50px' })
 
   return (
     <motion.article
       ref={ref}
-      initial={{ opacity: 0, y: 40 }}
+      initial={{ opacity: 0, y: 32 }}
       animate={inView ? { opacity: 1, y: 0 } : {}}
-      transition={{ duration: 0.5, delay: (index % 3) * 0.1 }}
-      className={`group relative flex flex-col gap-4 p-6 rounded-2xl bg-gradient-to-br ${feature.gradient} border border-slate-800 hover:border-slate-600 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl cursor-default`}
+      transition={{ duration: 0.5, delay: (index % 3) * 0.08 }}
+      className="group relative flex flex-col gap-5 p-6 rounded-2xl bg-[#0d1117] border border-white/7 hover:border-white/15 transition-all duration-300 hover:-translate-y-1.5"
       id={`feature-card-${index}`}
+      style={{
+        boxShadow: '0 1px 0 0 rgba(255,255,255,0.04) inset',
+      }}
     >
-      <div
-        className={`w-12 h-12 rounded-xl bg-gradient-to-br ${feature.iconBg} flex items-center justify-center shadow-lg flex-shrink-0`}
-      >
-        <feature.icon className="w-6 h-6 text-white" />
+      {/* Icon */}
+      <div className="relative w-fit">
+        <div
+          className={`w-12 h-12 rounded-xl bg-gradient-to-br ${feature.iconGradient} flex items-center justify-center shadow-lg`}
+          style={{ boxShadow: `0 8px 24px ${feature.glowColor}25` }}
+        >
+          <feature.icon className="w-6 h-6 text-white" strokeWidth={1.75} />
+        </div>
       </div>
 
+      {/* Text */}
       <div>
-        <h3 className="text-base font-semibold text-white mb-2 group-hover:text-[#00AEEF] transition-colors">
+        <h3 className="text-base font-semibold text-white mb-2 group-hover:text-[#00AEEF] transition-colors duration-300">
           {feature.title}
         </h3>
-        <p className="text-sm text-slate-400 leading-relaxed">
+        <p className="text-sm text-slate-500 leading-relaxed">
           {feature.description}
         </p>
       </div>
 
-      <div className="absolute inset-0 rounded-2xl overflow-hidden pointer-events-none">
-        <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-gradient-to-br from-white/5 to-transparent" />
-      </div>
+      {/* Subtle hover glow */}
+      <div
+        className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"
+        style={{
+          background: `radial-gradient(circle at 50% 0%, ${feature.glowColor}08, transparent 70%)`,
+        }}
+      />
     </motion.article>
   )
 }
@@ -144,33 +156,36 @@ export default function FeaturesSection() {
   const headingInView = useInView(headingRef, { once: true, margin: '-60px' })
 
   return (
-    <section id="features" className="relative bg-slate-950 py-24 md:py-32">
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-64 h-px bg-gradient-to-r from-transparent via-[#00AEEF] to-transparent" />
+    <section id="features" className="relative bg-slate-950 py-24 md:py-36">
+      {/* Top border accent */}
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-64 h-px bg-gradient-to-r from-transparent via-[#00AEEF]/60 to-transparent" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Heading */}
         <motion.div
           ref={headingRef}
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 24 }}
           animate={headingInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <span className="inline-block px-4 py-1.5 bg-[#00AEEF]/10 border border-[#00AEEF]/30 rounded-full text-[#00AEEF] text-sm font-medium mb-4">
+          <span className="inline-block px-4 py-1.5 bg-[#00AEEF]/10 border border-[#00AEEF]/25 rounded-full text-[#00AEEF] text-sm font-medium mb-4">
             Everything You Need
           </span>
-          <h2 className="text-4xl md:text-5xl font-extrabold text-white mb-6 tracking-tight">
+          <h2 className="text-4xl md:text-5xl font-extrabold text-white tracking-tight mb-4">
             Packed with{' '}
             <span className="bg-gradient-to-r from-[#00AEEF] to-[#0077B6] bg-clip-text text-transparent">
               Powerful Features
             </span>
           </h2>
-          <p className="text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed">
-            From encrypted chats to HD video calls - everything you need to
-            stay connected, express yourself, and share life&apos;s moments.
+          <p className="text-lg text-slate-500 max-w-xl mx-auto leading-relaxed">
+            From encrypted chats to HD video calls - everything you need to stay
+            connected and express yourself freely.
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {/* Feature grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {features.map((feature, i) => (
             <FeatureCard key={feature.title} feature={feature} index={i} />
           ))}
