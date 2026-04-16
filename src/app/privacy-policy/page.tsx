@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { ArrowLeft, Mail, Shield } from 'lucide-react'
+import { ArrowLeft, Mail, Shield, MessageCircle } from 'lucide-react'
 import Image from 'next/image'
 import type { Metadata } from 'next'
 
