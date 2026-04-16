@@ -1,36 +1,100 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ChatApplus 💬
 
-## Getting Started
+> **Connect Instantly. Chat Freely.**
 
-First, run the development server:
+ChatApplus is a next-generation messaging application landing page built with **Next.js 16**, **Tailwind CSS**, and **Framer Motion**. Designed with a modern SaaS aesthetic to showcase the ChatApplus mobile app.
+
+---
+
+## 🚀 Features
+
+- ⚡ **Real-time Messaging** — Ultra-fast chats with typing indicators and read receipts
+- 🎥 **HD Video Calls** — Crystal-clear face-to-face calling from anywhere
+- 🔒 **End-to-End Encryption** — Total privacy on every message and call
+- 📖 **Stories** — Ephemeral moments that disappear in 24 hours
+- 😄 **Express Hub** — Stickers, GIFs, and emoji reactions
+- 📞 **Voice Calls** — Crystal-clear audio with noise cancellation
+- 🖼️ **Rich Media** — Send high-quality photos and videos
+
+---
+
+## 🛠 Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| [Next.js 16](https://nextjs.org) | React framework (App Router) |
+| [Tailwind CSS](https://tailwindcss.com) | Utility-first styling |
+| [Framer Motion](https://www.framer.com/motion/) | Animations & transitions |
+| [Lucide React](https://lucide.dev) | Icon library |
+| [Google Fonts (Inter)](https://fonts.google.com/specimen/Inter) | Typography |
+
+---
+
+## 📦 Getting Started
+
+### Prerequisites
+- Node.js 18+
+- npm or yarn
+
+### Installation
 
 ```bash
+# Clone the repository
+git clone https://github.com/raju191/chatapplus.git
+cd chatapplus
+
+# Install dependencies
+npm install
+
+# Start the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📁 Project Structure
 
-## Learn More
+```
+src/
+├── app/
+│   ├── layout.tsx          # Root layout with metadata & favicon
+│   ├── page.tsx            # Home page
+│   ├── globals.css         # Global styles
+│   ├── privacy-policy/     # Privacy Policy page
+│   └── terms/              # Terms & Conditions page
+├── components/
+│   ├── Navbar.tsx          # Sticky navigation
+│   ├── HeroSection.tsx     # Hero split-layout with phone mockup
+│   ├── AboutSection.tsx    # Alternating content rows
+│   ├── FeaturesSection.tsx # Bento grid features showcase
+│   ├── ContactSection.tsx  # Contact form
+│   └── Footer.tsx          # Footer with links
+public/
+└── logo.jpeg               # Brand logo (favicon + UI)
+```
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📱 Download the App
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+[![Get it on Google Play](https://img.shields.io/badge/Google_Play-ChatApplus-00AEEF?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.chatawayplus.app)
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📄 Legal
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [Privacy Policy](https://chatapplus.com/privacy-policy)
+- [Terms & Conditions](https://chatapplus.com/terms)
+
+---
+
+## 📬 Contact
+
+- **Support:** support@chatawayplus.com
+- **General:** Contact@chatawayplus.com
+
+---
+
+<p align="center">Made with ❤️ by the ChatApplus Team</p>
