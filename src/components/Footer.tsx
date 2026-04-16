@@ -8,7 +8,7 @@ const navLinks = [
   { label: 'Home', href: '#home' },
   { label: 'About Us', href: '#about' },
   { label: 'Features', href: '#features' },
-  { label: 'Contact Us', href: '#contact' },
+  // { label: 'Contact Us', href: '#contact' },
 ]
 
 const socialLinks = [
@@ -41,15 +41,15 @@ export default function Footer() {
               onClick={(e) => handleNavClick(e, '#home')}
               className="flex items-center gap-2 group w-fit"
             >
-            <div className="w-9 h-9 rounded-xl overflow-hidden shadow-lg shadow-[#00AEEF]/30 group-hover:shadow-[#00AEEF]/50 transition-shadow flex-shrink-0">
-              <Image
-                src="/logo.jpeg"
-                alt="ChatApplus Logo"
-                width={36}
-                height={36}
-                className="w-full h-full object-cover"
-              />
-            </div>
+              <div className="w-9 h-9 rounded-xl overflow-hidden shadow-lg shadow-[#00AEEF]/30 group-hover:shadow-[#00AEEF]/50 transition-shadow flex-shrink-0">
+                <Image
+                  src="/logo.jpeg"
+                  alt="ChatApplus Logo"
+                  width={36}
+                  height={36}
+                  className="w-full h-full object-cover"
+                />
+              </div>
               <span className="text-xl font-bold bg-gradient-to-r from-white to-[#00AEEF] bg-clip-text text-transparent">
                 ChatApplus
               </span>
@@ -114,6 +114,7 @@ export default function Footer() {
               />
               <button
                 id="footer-subscribe-btn"
+                suppressHydrationWarning={true}
                 className="px-4 py-2.5 bg-gradient-to-r from-[#00AEEF] to-[#0077B6] hover:from-[#00AEEF]/90 hover:to-[#0077B6]/90 text-white text-sm font-semibold rounded-xl transition-all hover:scale-105 active:scale-95 whitespace-nowrap shadow-lg shadow-[#00AEEF]/20"
               >
                 Subscribe

@@ -264,13 +264,11 @@ const features = [
 
 export default function FeaturesSection() {
   const [activeId, setActiveId] = useState(1)
-  const sectionRef = useRef(null)
-  const inView = useInView(sectionRef, { once: true, margin: '-80px' })
 
   const active = features.find(f => f.id === activeId)!
 
   return (
-    <section id="features" ref={sectionRef} className="relative bg-slate-950 py-24 md:py-32 overflow-hidden">
+    <section id="features" className="relative bg-slate-950 py-24 md:py-32 overflow-hidden">
       {/* BG glow */}
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute top-1/2 left-1/4 -translate-y-1/2 w-[600px] h-[600px] bg-[#00AEEF]/6 rounded-full blur-[120px]" />
@@ -282,7 +280,8 @@ export default function FeaturesSection() {
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-50px" }}
           transition={{ duration: 0.6 }}
           className="text-center mb-16 md:mb-20"
         >
@@ -303,7 +302,8 @@ export default function FeaturesSection() {
         {/* Main interactive layout */}
         <motion.div
           initial={{ opacity: 0, y: 32 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-50px" }}
           transition={{ duration: 0.6, delay: 0.2 }}
           className="flex flex-col lg:flex-row gap-4 lg:gap-6"
         >
@@ -313,6 +313,7 @@ export default function FeaturesSection() {
               <button
                 key={f.id}
                 onClick={() => setActiveId(f.id)}
+                suppressHydrationWarning={true}
                 className={`group flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left transition-all duration-200 flex-shrink-0 lg:flex-shrink lg:w-full border ${
                   activeId === f.id
                     ? 'bg-slate-800 border-white/15 shadow-lg'
@@ -428,7 +429,8 @@ export default function FeaturesSection() {
         {/* Bottom feature pills */}
         <motion.div
           initial={{ opacity: 0, y: 16 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-50px" }}
           transition={{ duration: 0.5, delay: 0.5 }}
           className="mt-10 flex flex-wrap justify-center gap-2"
         >
