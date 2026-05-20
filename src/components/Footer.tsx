@@ -12,10 +12,10 @@ const navLinks = [
 ]
 
 const socialLinks = [
-  { icon: Globe, label: 'Website', href: '#' },
-  { icon: Mail, label: 'Email', href: '#' },
-  { icon: Share2, label: 'Share', href: '#' },
-  { icon: Code2, label: 'GitHub', href: '#' },
+  { icon: Globe, label: 'Website', href: 'https://www.chatapplus.com' },
+  { icon: Mail, label: 'Email', href: 'mailto:support@chatapplus.com' },
+  { icon: Share2, label: 'Share', href: 'https://www.rbirdone.com' },
+  { icon: Code2, label: 'GitHub', href: 'https://github.com/raju191' },
 ]
 
 export default function Footer() {
@@ -102,23 +102,21 @@ export default function Footer() {
               Stay Updated
             </h3>
             <p className="text-sm text-slate-500 mb-4">
-              Get the latest updates, features, and news about ChatApplus.
+              Get in touch with us for support, feedback, or partnerships.
             </p>
-            <div className="flex gap-2">
-              <input
-                id="footer-email-input"
-                type="email"
-                placeholder="you@example.com"
-                suppressHydrationWarning
-                className="flex-1 min-w-0 px-3 py-2.5 text-sm bg-slate-800/60 border border-slate-700 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-[#00AEEF] transition-colors"
-              />
-              <button
-                id="footer-subscribe-btn"
-                suppressHydrationWarning={true}
-                className="px-4 py-2.5 bg-gradient-to-r from-[#00AEEF] to-[#0077B6] hover:from-[#00AEEF]/90 hover:to-[#0077B6]/90 text-white text-sm font-semibold rounded-xl transition-all hover:scale-105 active:scale-95 whitespace-nowrap shadow-lg shadow-[#00AEEF]/20"
-              >
-                Subscribe
-              </button>
+            <div className="space-y-2">
+              <a href="mailto:support@chatapplus.com" className="flex items-center gap-2 text-sm text-slate-400 hover:text-[#00AEEF] transition-colors">
+                <Mail className="w-4 h-4" />
+                support@chatapplus.com
+              </a>
+              <a href="mailto:contact@chatapplus.com" className="flex items-center gap-2 text-sm text-slate-400 hover:text-[#00AEEF] transition-colors">
+                <Mail className="w-4 h-4" />
+                contact@chatapplus.com
+              </a>
+              <a href="mailto:admin@chatapplus.com" className="flex items-center gap-2 text-sm text-slate-400 hover:text-[#00AEEF] transition-colors">
+                <Mail className="w-4 h-4" />
+                admin@chatapplus.com
+              </a>
             </div>
           </div>
         </div>

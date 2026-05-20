@@ -104,7 +104,7 @@ export default function TermsPage() {
             <section id="acceptance">
               <SectionHeading number="1" title="Acceptance of Terms" />
               <Prose>
-                By downloading, accessing, or using the ChatAway+ mobile application, you agree to
+                By downloading, accessing, or using the ChatApp+ mobile application, you agree to
                 be bound by these Terms and Conditions. If you do not agree to these terms, we
                 kindly ask that you refrain from using our service.
               </Prose>
@@ -113,7 +113,7 @@ export default function TermsPage() {
             {/* 2 */}
             <section id="description">
               <SectionHeading number="2" title="Description of Service" />
-              <Prose>ChatAway+ is a messaging application that allows users to:</Prose>
+              <Prose>ChatApp+ is a messaging application that allows users to:</Prose>
               <BulletList
                 items={[
                   'Send and receive secure text messages',
@@ -129,7 +129,7 @@ export default function TermsPage() {
             <section id="accounts">
               <SectionHeading number="3" title="User Accounts" />
               <Prose>
-                To use ChatAway+, you must create an account using your phone number and provide
+                To use ChatApp+, you must create an account using your phone number and provide
                 accurate, current, and complete information. You are responsible for:
               </Prose>
               <BulletList
@@ -190,7 +190,7 @@ export default function TermsPage() {
             <section id="ip">
               <SectionHeading number="6" title="Intellectual Property" />
               <Prose>
-                The ChatAway+ app, including its design, features, and content (excluding
+                The ChatApp+ app, including its design, features, and content (excluding
                 user-generated content), is owned by us and protected by copyright and other
                 intellectual property laws.
               </Prose>
@@ -255,7 +255,7 @@ export default function TermsPage() {
                 items={[
                   'Your right to use the service stops immediately',
                   'Your messages and account data may be deleted',
-                  'You must stop using the ChatAway+ application',
+                  'You must stop using the ChatApp+ application',
                 ]}
               />
             </section>
@@ -292,7 +292,7 @@ export default function TermsPage() {
                 <Prose>
                   To the fullest extent permitted by law, we shall not be liable for any indirect,
                   incidental, special, consequential, or punitive damages, including but not limited
-                  to loss of profits, data, or revenue arising from your use of ChatAway+.
+                  to loss of profits, data, or revenue arising from your use of ChatApp+.
                 </Prose>
               </div>
             </section>
@@ -327,12 +327,19 @@ export default function TermsPage() {
                   <Mail className="w-5 h-5 text-[#00AEEF] flex-shrink-0 mt-0.5" />
                   <div>
                     <p className="text-sm font-semibold text-white mb-1">Email</p>
-                    <a
-                      href="mailto:support@chatawayplus.com"
-                      className="text-sm text-[#00AEEF] hover:underline"
-                    >
-                      support@chatawayplus.com
-                    </a>
+                    <p className="text-sm text-slate-400">
+                      <a href="mailto:support@chatapplus.com" className="text-[#00AEEF] hover:underline">
+                        support@chatapplus.com
+                      </a>{' '}
+                      /{' '}
+                      <a href="mailto:contact@chatapplus.com" className="text-[#00AEEF] hover:underline">
+                        contact@chatapplus.com
+                      </a>{' '}
+                      /{' '}
+                      <a href="mailto:admin@chatapplus.com" className="text-[#00AEEF] hover:underline">
+                        admin@chatapplus.com
+                      </a>
+                    </p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">

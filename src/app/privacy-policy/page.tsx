@@ -38,7 +38,7 @@ const sections = [
         items: [
           {
             term: 'Messages',
-            detail: 'Text messages you send and receive through ChatAway+',
+            detail: 'Text messages you send and receive through ChatApp+',
           },
           {
             term: 'Message Metadata',
@@ -47,7 +47,7 @@ const sections = [
           {
             term: 'Contact Lists',
             detail:
-              'Information about who you communicate with on ChatAway+',
+              'Information about who you communicate with on ChatApp+',
           },
         ],
       },
@@ -132,7 +132,7 @@ export default function PrivacyPolicyPage() {
             <span className="text-[#00AEEF] font-medium">August 15, 2025</span>
           </p>
           <p className="mt-4 text-slate-400 max-w-2xl leading-relaxed">
-            ChatAway+ (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) is committed to protecting your
+            ChatApp+ (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) is committed to protecting your
             privacy. This Privacy Policy explains how we collect, use, disclose,
             and safeguard your information when you use our messaging
             application.
@@ -206,8 +206,8 @@ export default function PrivacyPolicyPage() {
               <ul className="space-y-2">
                 {[
                   ['Enable Messaging', 'Facilitate secure text communication between users'],
-                  ['Account Management', 'Create and maintain your ChatAway+ account'],
-                  ['Contact Discovery', 'Help you find friends and contacts who use ChatAway+'],
+                  ['Account Management', 'Create and maintain your ChatApp+ account'],
+                  ['Contact Discovery', 'Help you find friends and contacts who use ChatApp+'],
                   ['Message Delivery', 'Send push notifications for new messages and updates'],
                   ['Service Improvement', 'Analyze usage patterns to enhance app performance'],
                   ['Security', 'Prevent spam, fraud, and unauthorized access to accounts'],
@@ -231,7 +231,7 @@ export default function PrivacyPolicyPage() {
               <ul className="space-y-2 mb-6">
                 {[
                   ['Message Recipients', 'People you choose to send messages to'],
-                  ['Contacts', 'Your profile information with users in your contact list who also use ChatAway+'],
+                  ['Contacts', 'Your profile information with users in your contact list who also use ChatApp+'],
                   ['Service Providers', 'Third-party services that support app infrastructure (hosting, notifications, analytics)'],
                 ].map(([term, detail]) => (
                   <li key={term} className="flex gap-3 p-3.5 rounded-xl bg-slate-900/50 border border-slate-800">
@@ -292,7 +292,7 @@ export default function PrivacyPolicyPage() {
               <Prose>You have the right to:</Prose>
               <ul className="mt-4 space-y-2">
                 {[
-                  'Access your personal information stored in ChatAway+',
+                  'Access your personal information stored in ChatApp+',
                   'Update your profile, name, and status at any time',
                   'Delete specific messages or your entire account',
                   'Control who can message you and see your profile',
@@ -326,7 +326,7 @@ export default function PrivacyPolicyPage() {
             {/* Section 7 */}
             <section id="permissions">
               <SectionHeading number="7" title="App Permissions" />
-              <Prose>ChatAway+ requests access to:</Prose>
+              <Prose>ChatApp+ requests access to:</Prose>
               <div className="mt-4 space-y-4">
                 {[
                   {
@@ -390,7 +390,7 @@ export default function PrivacyPolicyPage() {
                 {[
                   "We'll notify you through the app",
                   'We\'ll update the "Last updated" date',
-                  'Continued use of ChatAway+ constitutes acceptance of changes',
+                  'Continued use of ChatApp+ constitutes acceptance of changes',
                 ].map((item) => (
                   <li key={item} className="flex items-center gap-3 p-3.5 rounded-xl bg-slate-900/50 border border-slate-800">
                     <span className="w-2 h-2 rounded-full bg-[#00AEEF] flex-shrink-0" />
@@ -412,12 +412,16 @@ export default function PrivacyPolicyPage() {
                   <div>
                     <p className="text-sm font-semibold text-white mb-1">Email</p>
                     <p className="text-sm text-slate-400">
-                      <a href="mailto:support@chatawayplus.com" className="text-[#00AEEF] hover:underline">
-                        support@chatawayplus.com
+                      <a href="mailto:support@chatapplus.com" className="text-[#00AEEF] hover:underline">
+                        support@chatapplus.com
                       </a>{' '}
                       /{' '}
-                      <a href="mailto:Contact@chatawayplus.com" className="text-[#00AEEF] hover:underline">
-                        Contact@chatawayplus.com
+                      <a href="mailto:contact@chatapplus.com" className="text-[#00AEEF] hover:underline">
+                        contact@chatapplus.com
+                      </a>{' '}
+                      /{' '}
+                      <a href="mailto:admin@chatapplus.com" className="text-[#00AEEF] hover:underline">
+                        admin@chatapplus.com
                       </a>
                     </p>
                   </div>
