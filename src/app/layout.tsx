@@ -9,11 +9,11 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.chatapplus.com'),
-  title: 'ChatApp+ - Connect Instantly, Share Freely',
+  metadataBase: new URL('http://localhost:3000'),
+  title: 'ChatApplus - Connect Instantly, Share Freely',
   description:
-    'ChatApp+ is a next-generation messaging app built in India with real-time chat, stories, and end-to-end encryption. Download now on Google Play Store.',
-  keywords: ['chat app', 'messaging', 'Indian messaging app', 'encrypted chat', 'ChatApp+', 'ChatApplus'],
+    'ChatApplus is a next-generation messaging app with real-time chat, HD video calls, stories, and end-to-end encryption. Stay connected securely.',
+  keywords: ['chat app', 'messaging', 'video calls', 'encrypted chat', 'ChatApplus'],
   icons: {
     icon: [
       { url: '/logo.jpeg', type: 'image/jpeg' },
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
     apple: '/logo.jpeg',
   },
   openGraph: {
-    title: 'ChatApp+ - Connect Instantly, Share Freely',
+    title: 'ChatApplus - Connect Instantly, Share Freely',
     description:
-      'Next-generation messaging app built in India with real-time chat, stories, and end-to-end encryption.',
+      'Next-generation messaging with real-time chat, stories, HD video calls, and end-to-end encryption.',
     type: 'website',
     images: ['/logo.jpeg'],
   },
