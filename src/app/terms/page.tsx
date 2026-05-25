@@ -327,12 +327,19 @@ export default function TermsPage() {
                   <Mail className="w-5 h-5 text-[#00AEEF] flex-shrink-0 mt-0.5" />
                   <div>
                     <p className="text-sm font-semibold text-white mb-1">Email</p>
-                    <a
-                      href="mailto:support@chatawayplus.com"
-                      className="text-sm text-[#00AEEF] hover:underline"
-                    >
-                      support@chatawayplus.com
-                    </a>
+                    <p className="text-sm text-slate-400">
+                      <a href="mailto:support@chatapplus.com" className="text-[#00AEEF] hover:underline">
+                        support@chatapplus.com
+                      </a>{' '}
+                      /{' '}
+                      <a href="mailto:contact@chatapplus.com" className="text-[#00AEEF] hover:underline">
+                        contact@chatapplus.com
+                      </a>{' '}
+                      /{' '}
+                      <a href="mailto:admin@chatapplus.com" className="text-[#00AEEF] hover:underline">
+                        admin@chatapplus.com
+                      </a>
+                    </p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">

@@ -412,12 +412,16 @@ export default function PrivacyPolicyPage() {
                   <div>
                     <p className="text-sm font-semibold text-white mb-1">Email</p>
                     <p className="text-sm text-slate-400">
-                      <a href="mailto:support@chatawayplus.com" className="text-[#00AEEF] hover:underline">
-                        support@chatawayplus.com
+                      <a href="mailto:support@chatapplus.com" className="text-[#00AEEF] hover:underline">
+                        support@chatapplus.com
                       </a>{' '}
                       /{' '}
-                      <a href="mailto:Contact@chatawayplus.com" className="text-[#00AEEF] hover:underline">
-                        Contact@chatawayplus.com
+                      <a href="mailto:contact@chatapplus.com" className="text-[#00AEEF] hover:underline">
+                        contact@chatapplus.com
+                      </a>{' '}
+                      /{' '}
+                      <a href="mailto:admin@chatapplus.com" className="text-[#00AEEF] hover:underline">
+                        admin@chatapplus.com
                       </a>
                     </p>
                   </div>
