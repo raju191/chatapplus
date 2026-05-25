@@ -143,6 +143,13 @@ export default function Footer() {
             >
               Terms of Service
             </Link>
+            <Link
+              href="/delete-account"
+              id="footer-delete-link"
+              className="text-xs text-slate-500 hover:text-red-400 transition-colors"
+            >
+              Delete Account
+            </Link>
           </div>
         </div>
       </div>
